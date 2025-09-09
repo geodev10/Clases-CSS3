@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto</title>
+  </head>
+  <body>
+    <!DOCTYPE html>
+    <html lang="en">
+      <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link
+          rel="shortcut icon"
+          href="/assets/img/logo/EcoVida-logo.ico"
+          type="image/x-icon"
+        />
+        <link rel="stylesheet" href="/css/styles.css" />
+        <title>EcoVida</title>
+      </head>
+      <body>
+        <header>
+          <nav class="navegacion">
+            <a href="/index.html">
+              <svg class="logo">
+                <use href="/assets/img/iconos.svg#icon-evlogo"></use>
+              </svg>
+            </a>
+            <ul class="navegacion__lista">
+              <li>
+                <a href="/index.html">Inicio</a>
+              </li>
+              <li>
+                <a href="/index.html#nosotros">Nosotros</a>
+              </li>
+              <li>
+                <a href="/index.html#servicios">Servicios</a>
+              </li>
+              <li>
+                <a href="/index.html#productos">Productos</a>
+              </li>
+              <li>
+                <a href="#clientes">Clientes</a>
+              </li>
+              <li>
+                <a class="active" href="/contacto.html">Contacto</a>
+              </li>
+            </ul>
+          </nav>
+
+          <img class="banner" src="/assets/img/banner2.jpg" />
+        </header>
+        <main>
+          <section class="contacto seccion">
+            <div class="contenedor">
+              <h1>Contactanos</h1>
+              <form>
+                <label for="nombre">Nombre completo:</label>
+                <input
+                  type="text"
+                  id="nombre"
+                  name="nombre"
+                  placeholder="Dayro Moreno"
+                  minlength="5"
+                  required
+                />
+
+                <label for="email">Correo electrónico:</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="luis.suarez@gmail.com"
+                  required
+                />
+
+                <label for="telefono">Teléfono:</label>
+                <input
+                  type="tel"
+                  id="telefono"
+                  name="telefono"
+                  placeholder="Teléfono o Celular"
+                />
+
+                <fieldset>
+                  <legend>¿Cómo deseas que te respondamos?</legend>
+                  <input
+                    type="radio"
+                    id="llamar"
+                    name="respuesta"
+                    value="llamar"
+                  />
+                  <label for="llamar">Llamada telefónica</label>
+
+                  <input
+                    type="radio"
+                    id="correo"
+                    name="respuesta"
+                    value="correo"
+                  />
+                  <label for="correo">Correo electrónico</label>
+                </fieldset>
+
+                <label for="motivos">Motivo de contacto:</label>
+                <select id="motivos" name="motivos" required>
+                  <option value="" disabled selected>
+                    Selecciona un motivo
+                  </option>
+                  <option value="servicios">Servicios</option>
+                  <option value="productos">Productos</option>
+                  <option value="cotizacion">Pedir cotización</option>
+                  <option value="distribucion">Quiero ser distribuidor</option>
+                  <option value="comentarios">Comentarios generales</option>
+                  <option value="quejas">Quejas/Reclamos</option>
+                </select>
+
+                <label class="label-mensaje" for="mensaje">Mensaje:</label>
+                <textarea
+                  id="mensaje"
+                  name="mensaje"
+                  placeholder="Escribe tu mensaje aquí"
+                ></textarea>
+
+                <input type="checkbox" id="terminos" name="terminos" required />
+                <label for="terminos">Acepto términos y condiciones.</label>
+
+                <input type="submit" value="Enviar" />
+              </form>
+            </div>
+          </section>
+
+          <section class="clientes seccion" id="clientes">
+            <h2>Clientes Satisfechos</h2>
+            <div class="contenedor">
+              <ul class="productos__lista">
+                <li>
+                  <figure>
+                    <img
+                      src="/assets/img/maria.jpg"
+                      alt="Maria lopez cliente satisfecha"
+                    />
+                    <figcaption>María López</figcaption>
+                  </figure>
+                  <p>
+                    “Gracias a EcoVida encontré productos ecológicos que
+                    realmente me ayudan a cuidar el planeta. ¡Ahora mi familia
+                    consume con conciencia y alegría cada día!”
+                  </p>
+                </li>
+                <li>
+                  <figure>
+                    <img
+                      src="/assets/img/Carlos.avif"
+                      alt="Roberto Perez cliente satisfecho"
+                    />
+                    <figcaption>Roberto Pérez</figcaption>
+                  </figure>
+                  <p>
+                    “El servicio fue increíble y los kits de siembra me
+                    permitieron armar un pequeño huerto en casa. Ahora puedo
+                    cultivar mis propias verduras con orgullo.”
+                  </p>
+                </li>
+                <li>
+                  <figure>
+                    <img
+                      src="/assets/img/andrea.jpg"
+                      alt="Andrea Torres cliente satisfecha"
+                    />
+                    <figcaption>Andrea Torres</figcaption>
+                  </figure>
+                  <p>
+                    “Confío en EcoVida porque sus productos son responsables con
+                    el medio ambiente y de excelente calidad. Me encanta que
+                    todo sea sostenible y útil a la vez.”
+                  </p>
+                </li>
+                <li>
+                  <figure>
+                    <img
+                      src="/assets/img/juanito.avif"
+                      alt="Juanito Alimaña cliente satisfecho"
+                    />
+                    <figcaption>Juanito Alimaña</figcaption>
+                  </figure>
+                  <p>
+                    “Una berriondera estos productos, parce. El kit de siembra
+                    es una chimba y ahora tengo mi huerto en casa, sembrando y
+                    cosechando como un rey.”
+                  </p>
+                </li>
+              </ul>
+            </div>
+          </section>
+        </main>
+        <footer>
+          <div class="seccion__footer">
+            <h2>Certificaciones</h2>
+            <ul class="footer__lista">
+              <li>
+                <img
+                  src="/assets/img/gestion.png"
+                  alt="Certificado gestion ambiental ISO 14001"
+                />
+              </li>
+              <li>
+                <img
+                  src="/assets/img/ambiental-colombia.png"
+                  alt="Certificado gestion ambiental Colombia"
+                />
+              </li>
+              <li>
+                <img
+                  src="/assets/img/carbono.jpg"
+                  alt="Certificado huella de carbono"
+                />
+              </li>
+              <li>
+                <img src="/assets/img/rain.png" alt="Certificado rain forest" />
+              </li>
+            </ul>
+          </div>
+          <div class="seccion__footer">
+            <h2>Visitános</h2>
+            <div>
+              <ul class="visitanos">
+                <li>
+                  <svg>
+                    <use href="/assets/img/iconos.svg#icon-localizacion"></use>
+                  </svg>
+                  <a href="#">Calle 10 No. 9 - 78 Centro</a>
+                </li>
+                <li>
+                  <svg>
+                    <use href="/assets/img/iconos.svg#icon-telefono"></use>
+                  </svg>
+                  <a href="tel:+575554433">+57 5554433</a>
+                </li>
+                <li>
+                  <svg>
+                    <use href="/assets/img/iconos.svg#icon-celular"></use>
+                  </svg>
+                  <a href="tel:+573163377893">+57 3163377893</a>
+                </li>
+              </ul>
+
+              <table>
+                <thead>
+                  <tr>
+                    <th colspan="2">Horarios de atención</th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Lunes a Viernes</td>
+                    <td class="espacio">7:00am - 5:30pm</td>
+                  </tr>
+                  <tr>
+                    <td>Sabado y Domingo</td>
+                    <td class="espacio">9:00am - 12:00pm</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </footer>
+      </body>
+    </html>
+  </body>
+</html>
